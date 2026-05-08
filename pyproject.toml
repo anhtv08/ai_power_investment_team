@@ -1,0 +1,25 @@
+[project]
+name = "investment_team"
+version = "0.1.0"
+description = "investment_team using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[litellm,tools]==1.9.3",
+    "onnxruntime==1.19.2",
+]
+
+[project.scripts]
+investment_team = "investment_team.main:run"
+run_crew = "investment_team.main:run"
+train = "investment_team.main:train"
+replay = "investment_team.main:replay"
+test = "investment_team.main:test"
+run_with_trigger = "investment_team.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
